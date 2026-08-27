@@ -1,0 +1,394 @@
+.confirmacion {
+  width: 100%;
+  padding:
+    clamp(2.5rem, 7vw, 5rem)
+    clamp(1.25rem, 5vw, 4rem);
+
+  color: #242424;
+  background-color: #f8f7f4;
+}
+
+.confirmacion__container {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+}
+
+.confirmacion__top-line {
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin-bottom: clamp(3rem, 7vw, 5rem);
+
+  background-color: rgba(36, 36, 36, 0.3);
+}
+
+/* Encabezado */
+
+.confirmacion__header {
+  width: min(100%, 620px);
+  margin: 0 auto clamp(2.5rem, 5vw, 4rem);
+
+  text-align: center;
+}
+
+.confirmacion__eyebrow {
+  margin: 0 0 0.8rem;
+
+  color: #686b4a;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.58rem, 1.2vw, 0.7rem);
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.confirmacion__title {
+  margin: 0;
+
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.confirmacion__description {
+  margin: 1rem 0 0;
+
+  color: #565656;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.7rem, 1.5vw, 0.82rem);
+  line-height: 1.65;
+}
+
+/* Formulario */
+
+.confirmacion__form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+
+  width: min(100%, 850px);
+  margin: 0 auto;
+}
+
+.confirmacion__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+
+  min-width: 0;
+}
+
+.confirmacion__field--full {
+  grid-column: 1 / -1;
+}
+
+.confirmacion__field label,
+.confirmacion__attendance legend {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.confirmacion__field input,
+.confirmacion__field select,
+.confirmacion__field textarea {
+  width: 100%;
+  min-height: 3.2rem;
+  padding: 0.85rem 1rem;
+
+  color: #242424;
+  background-color: transparent;
+  border: 1px solid rgba(36, 36, 36, 0.3);
+  border-radius: 0;
+  outline: none;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.75rem;
+
+  transition: border-color 0.3s ease;
+}
+
+.confirmacion__field textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.confirmacion__field input:focus,
+.confirmacion__field select:focus,
+.confirmacion__field textarea:focus {
+  border-color: #686b4a;
+}
+
+/* Opciones de asistencia */
+
+.confirmacion__attendance {
+  grid-column: 1 / -1;
+
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+
+  border: none;
+}
+
+.confirmacion__attendance legend {
+  margin-bottom: 0.65rem;
+  padding: 0;
+}
+
+.confirmacion__attendance-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.confirmacion__attendance-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+
+  min-height: 3.2rem;
+  padding: 0.8rem 1rem;
+
+  color: #242424;
+  background-color: transparent;
+  border: 1px solid rgba(36, 36, 36, 0.3);
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.68rem;
+  line-height: 1.3;
+  text-align: center;
+
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.confirmacion__attendance-option input {
+  width: 0.9rem;
+  height: 0.9rem;
+  margin: 0;
+
+  accent-color: #686b4a;
+}
+
+.confirmacion__attendance-option--selected {
+  color: #ffffff;
+  background-color: #686b4a;
+  border-color: #686b4a;
+}
+
+/* Cantidad de invitados */
+
+.confirmacion__quantity {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr 3.2rem;
+
+  min-height: 3.2rem;
+
+  border: 1px solid rgba(36, 36, 36, 0.3);
+}
+
+.confirmacion__quantity button {
+  padding: 0;
+
+  color: #242424;
+  background-color: transparent;
+  border: none;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.2rem;
+
+  cursor: pointer;
+}
+
+.confirmacion__quantity button:first-child {
+  border-right: 1px solid rgba(36, 36, 36, 0.2);
+}
+
+.confirmacion__quantity button:last-child {
+  border-left: 1px solid rgba(36, 36, 36, 0.2);
+}
+
+.confirmacion__quantity button:disabled {
+  cursor: not-allowed;
+  opacity: 0.3;
+}
+
+.confirmacion__quantity output {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.4rem;
+}
+
+/* Mensaje de error */
+
+.confirmacion__error {
+  grid-column: 1 / -1;
+
+  margin: 0;
+
+  color: #9d3131;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Botón enviar */
+
+.confirmacion__submit {
+  grid-column: 1 / -1;
+
+  width: min(100%, 330px);
+  min-height: 3.2rem;
+  margin: 1rem auto 0;
+  padding: 0.8rem 1.2rem;
+
+  color: #ffffff;
+  background-color: #686b4a;
+  border: 1px solid #686b4a;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.confirmacion__submit:hover {
+  color: #686b4a;
+  background-color: transparent;
+}
+
+.confirmacion__submit:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.confirmacion__deadline {
+  margin: 1.5rem 0 0;
+
+  color: #666666;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.65rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Respuesta enviada */
+
+.confirmacion__success {
+  width: min(100%, 620px);
+  margin: 0 auto;
+  padding-block: clamp(3rem, 8vw, 6rem);
+
+  text-align: center;
+}
+
+.confirmacion__success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 3.5rem;
+  height: 3.5rem;
+  margin: 0 auto 1.5rem;
+
+  color: #ffffff;
+  background-color: #686b4a;
+  border-radius: 50%;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.2rem;
+}
+
+.confirmacion__success-title {
+  margin: 0;
+
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 400;
+}
+
+.confirmacion__success-text {
+  margin: 1rem 0 0;
+
+  color: #565656;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.78rem;
+}
+
+.confirmacion__new-response {
+  margin-top: 2rem;
+  padding: 0.7rem 1rem;
+
+  color: #242424;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #242424;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+
+  cursor: pointer;
+}
+
+/* Celulares */
+
+@media (max-width: 599px) {
+  .confirmacion__form {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .confirmacion__field--full,
+  .confirmacion__attendance,
+  .confirmacion__submit,
+  .confirmacion__error {
+    grid-column: auto;
+  }
+
+  .confirmacion__attendance-options {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .confirmacion__title {
+    font-size: 2.3rem;
+  }
+
+  .confirmacion__field input,
+  .confirmacion__field select,
+  .confirmacion__field textarea,
+  .confirmacion__quantity {
+    min-height: 3rem;
+  }
+
+  .confirmacion__submit {
+    width: 100%;
+  }
+}
